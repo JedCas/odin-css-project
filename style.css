@@ -1,0 +1,14 @@
+.body{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: center;
+}
+.header{
+    background: #1F2937;
+}
+
+.header.Logo{
+    font-size: 24px;
+    color: #F9FAF8;
+}
