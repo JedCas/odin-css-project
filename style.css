@@ -1,14 +1,45 @@
-.body{
+body{
+    height: 100%;
+    margin: 0;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     align-content: center;
 }
-.header{
-    background: #1F2937;
+.block{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10%;
+}
+#block1 .block-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-.header.Logo{
-    font-size: 24px;
+header .block-content{
+    font-family: "Roboto Light", sans-serif;
+    padding: 15px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+.Logo{
+    font-weight: bold;
+    margin-right: auto;
+}
+.block-content{
+    margin-right: 20%;
+    margin-left: 20%;
+}
+header,
+#block1,
+footer{
+    background: #1F2937;
     color: #F9FAF8;
+}
+h1{
+    font-family: "Roboto Light", sans-serif;
+    font-weight: bold;
 }
