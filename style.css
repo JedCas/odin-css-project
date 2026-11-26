@@ -80,10 +80,48 @@ h1{
     background: #E5E7EB;
 }
 #block3 .block-content{
+    font-family: "Roboto Light", sans-serif;
     display: flex;
     flex-direction: column;
     justify-content: space-evenly;
     align-items: end;
+}
+.paragraph{
+    color: #1F2937;
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+}
+.author {
+    font-size: 24px;
+    font-weight: bold;
+}
+#block4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#block4 .block-content{
+    display: flex;
+    flex-direction: row;
+}
+.box{
+    font-family: "Roboto Light", sans-serif;
+    background: #3882F6;
+    color: #F9FAF8;
+    width: auto;
+    padding: 30px 200px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.box .div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex:2;
 }
 header .block-content{
     font-family: "Roboto Light", sans-serif;
@@ -91,6 +129,15 @@ header .block-content{
     display: flex;
     justify-content: end;
     align-items: center;
+}
+#button2{
+    font-family: "Roboto Light", sans-serif;
+    color: #F9FAF8;
+    background: #3882F6;
+    border: 2px solid #F9FAF8;
+    border-radius: 5px;
+    width: 150px;
+    height: 30px;
 }
 .Logo{
     font-weight: bold;
@@ -107,5 +154,13 @@ footer{
     background: #1F2937;
     color: #F9FAF8;
 }
-#image{
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center
+}
+
+footer .block-content{
+    font-family: "Roboto Light",sans-serif;
 }
